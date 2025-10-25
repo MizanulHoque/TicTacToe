@@ -71,6 +71,16 @@ This project allows two players to play the classic Tic Tac Toe game with a grap
 
 ---
 
+## 📷 Screenshots
+
+Below are screenshots of the game (click to enlarge):
+
+![Tic Tac Toe - Main board](images/Image1.png)
+![Tic Tac Toe - X wins](images/Image2.png)
+![Tic Tac Toe - Scoreboard](images/Image3.png)
+
+---
+
 ## 🧑‍💻 Author
 
 **Mizanul Hoque**  
